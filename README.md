@@ -287,8 +287,7 @@ postman/TaskAPI.postman_collection.json
 
 ---
 
-## Author
 
-Abhinav Pandey
+
 
 Built as a CRUD API assignment using Express.js, MongoDB, and Mongoose.
